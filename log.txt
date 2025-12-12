@@ -1,0 +1,3 @@
+foo; args: a=1, b=2, c=3; kwargs: c=3; execution time: 0.10 sec.
+greet; args: name=Sam, greeting=Hello; kwargs: ; execution time: 0.05 sec.
+greet; args: name=Emily, greeting=Hi; kwargs: greeting=Hi; execution time: 0.05 sec.
