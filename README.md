@@ -5,7 +5,7 @@ EPAM kurslarındaki görevlerin çözümleri. Her kurs kendi üst klasöründe d
 | Kurs | Klasör | Durum |
 |---|---|---|
 | Python | [`python/`](python) | 39/39 çözüldü, 3'ünde test kalıyor |
-| Git & GitHub | [`git-github/`](git-github) | Devam ediyor |
+| Git & GitHub | [`git-github/`](git-github) | 1/1 tamamlandı |
 
 **Kural:** Görev ayrıca yeni bir repo istemiyorsa her şey bu repoda, ilgili klasörde yapılır.
 
@@ -92,4 +92,4 @@ Durum: ✅ testler geçiyor · ⚠️ test kalıyor (aşağıda not) · ⏳ baş
 
 | Görev | Durum |
 |---|---|
-| [I Can Win](git-github/i-can-win) | ⏳ |
+| [I Can Win](git-github/i-can-win) | ✅ |

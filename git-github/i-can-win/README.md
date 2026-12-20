@@ -16,15 +16,59 @@
 
 ## İlerleme
 
-- [ ] 1. SSH anahtarı oluşturuldu, GitHub'a eklendi, remote SSH'a çevrildi
+- [x] 1. SSH anahtarı (`ed25519`) GitHub'da kayıtlı, remote SSH'a çevrildi
 - [x] 2. `user.name` / `user.email` ayarlı
 - [x] 3. Repo (bu repo, `metehan-ugus/EPAM`)
-- [ ] 4. `song.txt` (ilk yarı)
-- [ ] 5. Commit "add first half of my favorite song" + push
-- [ ] 6. GitHub'da kontrol
-- [ ] 7. Web arayüzünden ikinci yarı, commit "finish my song"
-- [ ] 8. `git pull` ve kontrol
+- [x] 4. [`song.txt`](song.txt) (ilk yarı)
+- [x] 5. Commit "add first half of my favorite song" + push (`c15adc6`)
+- [x] 6. GitHub'da kontrol
+- [x] 7. Web arayüzünden ikinci yarı, commit "finish my song" (`c860200`)
+- [x] 8. `git pull` ve kontrol
 
 ## Kullanılan komutlar / notlar
 
-_(Görev yapılırken doldurulacak.)_
+**1. SSH**
+
+```
+ssh-keygen -t ed25519                                        # anahtar çifti (~/.ssh/id_ed25519 + .pub)
+Get-Content $env:USERPROFILE\.ssh\id_ed25519.pub | Set-Clipboard
+# GitHub → Settings → SSH and GPG keys → New SSH key → yapıştır
+ssh -T git@github.com                                        # "Hi metehan-ugus! You've successfully authenticated"
+```
+
+- Sadece `.pub` (açık anahtar) paylaşılır; uzantısız `id_ed25519` özel anahtardır.
+- İlk bağlantıda GitHub'ın host parmak izi sorulur; resmi değer
+  `SHA256:+DiY3wvvV6TuJJhbpZisF/zLDA0zPMSvHdkr4UvCOqU` ise `yes`.
+- Remote HTTPS ise SSH anahtarı kullanılmaz; SSH'a çevir:
+
+```
+git remote set-url origin git@github.com:metehan-ugus/EPAM.git
+git remote -v
+git fetch
+```
+
+**2. Kimlik**
+
+```
+git config --global user.name "Metehan Uğuş"
+git config --global user.email "ugusmetehan@gmail.com"
+```
+
+**4–5. İlk yarı**
+
+```
+git status
+git add git-github/i-can-win/song.txt    # "." yerine dosya yolu: commit'e sadece bu dosya girer
+git commit -m "add first half of my favorite song"
+git push
+```
+
+**7. Web arayüzü:** dosya → kalem ikonu → ikinci yarı → *Commit changes...* →
+mesajı varsayılan `Update song.txt` yerine `finish my song` yap → *Commit directly to the main branch*.
+
+**8. Yerele çekme**
+
+```
+git pull                  # Fast-forward
+git log --oneline -3
+```
