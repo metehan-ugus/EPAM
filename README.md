@@ -5,9 +5,11 @@ EPAM kurslarındaki görevlerin çözümleri. Her kurs kendi üst klasöründe d
 | Kurs | Klasör | Durum |
 |---|---|---|
 | Python | [`python/`](python) | 39/39 çözüldü, 3'ünde test kalıyor |
-| Git & GitHub | [`git-github/`](git-github) | 1/1 tamamlandı |
+| Git & GitHub | [`git-github/`](git-github) | 4/5 tamamlandı |
 
 **Kural:** Görev ayrıca yeni bir repo istemiyorsa her şey bu repoda, ilgili klasörde yapılır.
+Yeni repo isteyen görevlerde o repo ilgili görev klasörünün altındaki `repo/` klasörüne klonlanır;
+bu repo onu `.gitignore` ile yok sayar, notlar görev klasörünün `README.md`'sinde tutulur.
 
 ## Testler
 
@@ -93,3 +95,7 @@ Durum: ✅ testler geçiyor · ⚠️ test kalıyor (aşağıda not) · ⏳ baş
 | Görev | Durum |
 |---|---|
 | [I Can Win](git-github/i-can-win) | ✅ |
+| [Bring It On](git-github/bring-it-on) | ✅ |
+| [Hurt Me Plenty](git-github/hurt-me-plenty) | ✅ |
+| [Hardcore](git-github/hardcore) | ✅ |
+| Nightmare! | ⏳ |
